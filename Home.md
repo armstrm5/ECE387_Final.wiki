@@ -1,4 +1,4 @@
-Welcome to the ECE387_Final wiki!
+
 # Interactive Plank Game
 **Problem:** One of the biggest problems that I found in the gym setting, is that working out your core can be a tedious and difficult process. For this reason, many people (including myself) will often skip working out one of our most useful muscle groups. 
 
@@ -8,7 +8,7 @@ Welcome to the ECE387_Final wiki!
 * Arduino Mega2560: $15.99
 * Arduino Nano: $13.99
 * MPU6050 Gyroscope/ Accelerometer: $8.99
-* 3.2' TFTLCD Shield: $11.99
+* HC-06 Bluetooth module: $3.29
 * Jumper wires: $2.50
 * Breadboards: $2.00
 * 15.7' Wooden exercise balance stability trainer: $18.99
