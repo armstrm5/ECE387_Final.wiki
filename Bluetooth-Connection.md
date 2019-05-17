@@ -36,4 +36,4 @@ void loop() {
   state = 0;
 }
 ```
-
+![HC-05 pin assignment](https://github.com/armstrm5/ECE387_Final/blob/master/HC-05%20Pin%20Assignments.JPG)
