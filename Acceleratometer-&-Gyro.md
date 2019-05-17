@@ -8,4 +8,28 @@ Accelerometers work on the principle of piezo electric effect. The best depictio
 Gyroscopes work on the principle of coriolis acceleration. Imagining a fork-like structure that is constantly moving back and forth. This fork is held in place by piezo electric crystals. When you try to tilt the arrangement, the crystals experience a force in that direction form the inertia of the fork. The crystals can then produce a current in consensus with the piezo electric effect, and the value can be refined by the arduino.
 
 ### **Math**
-The MPU 6050 initally gives Quaternion angle values (set of values that extend complex numbers as they relate to three dimensional axes). These may be convenient for some, but dealing with them in such high capacity would be frustrating. SO I converted them to Euler angles using  
+The MPU 6050 initally gives Quaternion angle values (set of values that extend complex numbers as they relate to three dimensional axes). These may be convenient for some, but dealing with them in such high capacity would be frustrating. SO I converted them to Euler angles using  this C program
+```
+Static void toEulerAngle(const Quaterniond& q, double& roll, double& pitch, double& yaw)
+{
+	// roll (x-axis rotation)
+	double sinr_cosp = +2.0 * (q.w() * q.x() + q.y() * q.z());
+	double cosr_cosp = +1.0 - 2.0 * (q.x() * q.x() + q.y() * q.y());
+	roll = atan2(sinr_cosp, cosr_cosp);
+
+	// pitch (y-axis rotation)
+	double sinp = +2.0 * (q.w() * q.y() - q.z() * q.x());
+	if (fabs(sinp) >= 1)
+		pitch = copysign(M_PI / 2, sinp); // use 90 degrees if out of range
+	else
+		pitch = asin(sinp);
+
+	// yaw (z-axis rotation)
+	double siny_cosp = +2.0 * (q.w() * q.z() + q.x() * q.y());
+	double cosy_cosp = +1.0 - 2.0 * (q.y() * q.y() + q.z() * q.z());  
+	yaw = atan2(siny_cosp, cosy_cosp);
+}
+}
+```
+In the source code, I referenced Yaw Pitch and Roll. This is just common syntax for axis rotation.
+![Yaw Pitch Roll](https://www.researchgate.net/figure/Screenshot-of-an-applet-to-visualize-the-relationship-of-yaw-pitch-roll-angles-and_fig2_305892788)
