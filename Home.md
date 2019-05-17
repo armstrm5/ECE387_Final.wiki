@@ -7,4 +7,8 @@ An arduino controlling both the MPU 6050 acceleromter/gyroscope and the HC-05 bl
 
 ![Design](https://github.com/armstrm5/ECE387_Final/blob/master/Images/plank%20game1.jpg)
 
+![Testing](https://github.com/armstrm5/ECE387_Final/blob/master/Images/testing.jpg)
+
+Check out the video [here](https://www.youtube.com/watch?v=WoUNfeH9gWw)
+It was difficult to capture what was happening on screen and someone doing a plank on screen. So I rotate the stabilizing board by hand.
 
