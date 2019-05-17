@@ -5,7 +5,7 @@
 **Solution:** After being inspired by the [STEALTH CORE TRAINER](https://www.stealthbodyfitness.com/) I set out to create my own interactive plank game using an Arduino-based, embedded system. 
 An arduino controlling both the MPU 6050 acceleromter/gyroscope and the HC-05 bluetooth module was mounted on top of the exercise stability trainer. The data from the MPU 6050 is wirelessly transferred to a processing program that depicts the user's position prompts them with a randomly generated direction to lean.
 
-![Design](https://github.com/armstrm5/ECE387_Final/blob/master/Images/plank%20game.jpg)
+![Design](https://github.com/armstrm5/ECE387_Final/blob/master/Images/plank%20game1.jpg)
 
 
 **Materials:** 
