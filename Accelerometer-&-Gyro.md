@@ -1,6 +1,8 @@
 ## **MPU 6050**
 This particular chip is an embedded system in and of itself consisting of both an accelerometer, gyroscope, digital motion processor and temperature sensor. The digital motion processor (DMP) processes teh values retrieved from the accelerometer and gyroscope to give accurate 3D values. I did not make use of the temperature function.
 
+![MPU 6050](https://github.com/armstrm5/ECE387_Final/blob/master/Images/MPU6050%20pin.JPG)
+
 ### **Accelerometer**
 Accelerometers work on the principle of piezo electric effect. The best depiction of this effect, I have heard is to imagine a cuboidal box, having a small ball inside of it. The walls of this box are made from piezo electric crystals. Whenever you tilt the box, the ball is forced move in that direction and collide with that wall. The collision create electrical currents. Having six total walls within the cuboid (or three opposite pairs) allows the device to take measurements corresponding to the X, Y and Z axes in 3D space.
 
@@ -32,4 +34,4 @@ Static void toEulerAngle(const Quaterniond& q, double& roll, double& pitch, doub
 }
 ```
 In the source code, I referenced Yaw Pitch and Roll. This is just common syntax for axis rotation.
-![Yaw Pitch Roll](https://www.researchgate.net/figure/Screenshot-of-an-applet-to-visualize-the-relationship-of-yaw-pitch-roll-angles-and_fig2_305892788)
+![YPR](https://github.com/armstrm5/ECE387_Final/blob/master/Images/Pitch_roll_yaw.JPG)
